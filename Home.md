@@ -1,4 +1,4 @@
-Welcome to CS5590_Python_Fall2017 Assignments 
+# Welcome to CS5590_Python_Fall2017 Assignments 
 Task1: Read a file and calculate the word frequency 
 ![](https://github.com/nmhw9/CS5590_Python_Fall2017/blob/master/LAB%20Assignment1/Task1_Readfile_split.PNG)
 Task2:  Input string and check if it contains all letters of the alphabet
